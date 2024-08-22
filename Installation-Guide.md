@@ -1,6 +1,6 @@
 # Welcome to the SilverMation Installation Guide!
 
-This guide will assist you in installing and running the My Tel-U Launcher on your system.
+This guide will assist you in installing and running the SilverMation on your system.
 
 Before installing SilverMation, Let's make sure your system meets the following requirements. You can verify this by right clicking on Start or Windows logo on the Taskbar. Your Windows specification will be listed under `Windows specifications`.
 
