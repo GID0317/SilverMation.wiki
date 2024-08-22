@@ -1,0 +1,4 @@
+# Welcome to the SilverMation wiki!
+
+### Guides
+- [Instalation Guide](s)
