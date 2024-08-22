@@ -20,7 +20,7 @@ To run SilverMation, your system must meet the following criteria:
 
 - We Recomend you to run it from Windows 10 (1803+) or Windows 11 (64-bit systems)
 - Ensure you have [.NET 8 Runtime or Greater .NET version](https://dotnet.microsoft.com/en-us/download) installed. If not already installed, start the program, and you'll be prompted to download and install it.
-Remember to regularly update your Windows version for optimal performance. If you're already using Windows 11 or a version beyond the minimum requirement, you should be able to run the My Tel-U Launcher without any issues.
+Remember to regularly update your Windows version for optimal performance.
 
 
 ## How can I install the SilverMation?
