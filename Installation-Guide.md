@@ -76,4 +76,4 @@ If you've successfully installed it, it will look like this. You can find it in 
 
 <img src="https://github.com/user-attachments/assets/f0f3d043-bfe2-4968-a237-9660a2a84bb3" alt="image" width="500"/>
 
-<img src="https://github.com/user-attachments/assets/bae70f80-9eab-4eeb-8fc7-0c4f4cd2b0ee" alt="image" width="100"/> Congratulations You should now have SilverMation installed! If you encounter any issues, please submit a [Bug Report](https://github.com/GID0317/SilverMation/issues/new/choose)! 
+Congratulations You should now have SilverMation installed! If you encounter any issues, please submit a [Bug Report](https://github.com/GID0317/SilverMation/issues/new/choose)! 
