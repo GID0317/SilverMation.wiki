@@ -13,7 +13,7 @@ Or you can also press <kbd>Windows</kbd> + <kbd>R</kbd>, type `winver`, and pres
 
 <div style="display: flex; align-items: center;">
     <img src="https://github.com/user-attachments/assets/e5bf5ea0-6ad4-4685-99f5-e920747616cd" alt="image" width="590"/>
-    <img src="https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/88c8201a-73ee-41c1-84c3-0f8154677400" alt="System Requirements" width="250"/>
+    <img src="https://github.com/GID0317/MyTel-U_WinUI3/assets/108791227/88c8201a-73ee-41c1-84c3-0f8154677400" alt="System Requirements" width="280"/>
 </div>
 
 To run SilverMation, your system must meet the following criteria:
